@@ -1,2 +1,0 @@
-# The E-Stop
-An important part of Going Merry's operation is its E-Stop system. Safety counts for 1/6th of the IGVC judging criteria, so the E-Stop system must be rugged and work perfectly. This system is not here only to get points, it serves a practical purpose. Going Merry has many sharp edges and a hard metal frame, so members must familiarize themselves with the E-Stop in order to not be ran over and hurt.
