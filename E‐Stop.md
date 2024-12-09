@@ -5,3 +5,6 @@ The system has 2 components, **mechanical** and **wireless**. Both components ar
 
 ## Mechanical
 The mechanical E-Stop is composed of a large red button located on the rear of the robot. An E-Stop is triggered whenever the button is pressed down, and is disengaged whenever the button is twisted clockwise, springing the button back up.
+
+## Wireless
+The wireless E-Stop is composed of an on-board PCB and a handheld remote. The custom PCB can handle many tasks, one of which is the wireless E-Stop. Whenever the button for the E-Stop is pressed on the remote, it sends out a wireless signal. The PCB receives this signal and triggers one of its N-Type MOSFETS to turn off, triggering an E-Stop. Since the board uses N-type MOSFETS for its logic, there is an added safety feature where the board must receive power and turn on a GPIO pin in order to make the MOSFETS activate. If the board is not receiving power or is malfunctioning, the E-Stop will be engaged indefinitely, preventing any erratic behavior.
