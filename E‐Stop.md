@@ -4,7 +4,7 @@ An important part of Going Merry's operation is its E-Stop system. Safety counts
 The system has 2 components, **mechanical** and **wireless**. Both components are located on the same circuit, which switches a relay. Their job is to break the circuit whenever they are triggered, causing the relay to disengage and kill the power to Going Merry's motors. A circuit diagram is located below.
 
 ![Diagram of how the E-Stop system should be wired up](https://github.com/ozatyx/rutgers_igvc_electrical/blob/main/images/estop_circuit.png)
-Diagram of how the E-Stop system should be wired up. Notice how both the mechanical and wireless ways to trigger the E-Stop is in red.
+Diagram of how the E-Stop system should be wired up. Notice how both the mechanical and wireless ways to trigger the E-Stop is in red, and the circuit is representing the actual connections when any E-Stop component is triggered.
 
 ## Mechanical
 The mechanical E-Stop is composed of a large red button located on the rear of the robot. An E-Stop is triggered whenever the button is pressed down, and is disengaged whenever the button is twisted clockwise, springing the button back up.
