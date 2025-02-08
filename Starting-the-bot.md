@@ -29,4 +29,4 @@ This is the default behavior if the ODrive was not pre-calibrated. Make sure to 
 
 ## Problematic startup behavior:
 
-Refer to the troubleshooting page.
+Refer to the [troubleshooting](https://github.com/ozatyx/rutgers_igvc_electrical/wiki/Troubleshooting) page.
