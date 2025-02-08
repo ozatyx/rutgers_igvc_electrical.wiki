@@ -1,4 +1,4 @@
-# Sending Code To a Board
+# Interfacing With a Board
 
 Each board (E-Stop PCB, ODrive, etc) has a different way of uploading code successfully. Make sure to follow these steps in order to flash a board pain-free. Make sure that your code can compile before flashing.
 
