@@ -19,7 +19,7 @@ When done properly, the relay should make an audible click and the ODrive's onbo
 This means that the ODrive was pre-calibrated. The slight turn means that the motor encoder is spinning to find its index pulse.
 
 
-### One motor beeps and slowly rotates back and forth:
+### One motor beeps and slowly rotates back and forth, followed by the second motor:
 
 This means that the ODrive is running its calibration process. Usually, this behavior must be activated manually using odrivetool. Otherwise, some scripts like manual_control.py can trigger it on startup or after reconnecting to the ODrive.
 
