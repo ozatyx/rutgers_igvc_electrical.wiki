@@ -8,8 +8,7 @@
 
 ## After doing these checks, you can now safely activate the bot: 
 1. Flip the switch on the rear left side
-2. Turn on the buck booster closest to the 24V bus bar (Press the button labeled ON/OFF)
-3. Disengage the mechanical E-Stop
+2. Disengage the mechanical E-Stop
 
 When done properly, the relay should make an audible click and the ODrive's onboard green LED should be lit, indicating that it has power. The bot will also do one of the behaviors below.
 
