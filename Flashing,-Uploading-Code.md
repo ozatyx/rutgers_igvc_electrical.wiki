@@ -13,7 +13,7 @@ Each board (E-Stop PCB, ODrive, etc) has a different way of uploading code succe
 
 4. Repeatedly press **EN** button until it shows that it connected and is flashing code on the IDE.
 
-5. Unplug USBC cable and plug it back in.
+5. Power cycle the PCB by unplugging the cable and plugging it in, or by turning the bot on and off again.
   
 
 After rebooting, the board should now be running the newly flashed code. If not, refer to the troubleshooting page.
