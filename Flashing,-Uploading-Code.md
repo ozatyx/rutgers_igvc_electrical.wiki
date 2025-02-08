@@ -31,8 +31,7 @@ Some cables are too wide to fit through the ODrive casing. Make sure to find a m
 2. Ensure that the board has power, LED is on  
 The board will only turn on if given power to the DC +/- terminal. **It will not turn on with micro USB alone**.
 
-4. Check odrivetool to see if board connects properly, otherwise visit troubleshooting
-
+4. Check odrivetool to see if board connects properly, otherwise visit [troubleshooting](https://github.com/ozatyx/rutgers_igvc_electrical/wiki/Troubleshooting)
 3. Close odrivetool and run code
 
 
